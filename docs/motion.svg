@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="516" viewBox="0 0 1024 516">
+<title>Walking biped measurements</title>
+<rect width="1024" height="516" rx="20" fill="#f4f7f9"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="40" y="42" font-size="28" font-weight="700" text-anchor="start" fill="#172f43">Walking biped</text>
+<text x="40" y="71" font-size="17" font-weight="500" text-anchor="start" fill="#495e70">World motion in Blender units</text>
+<text x="40" y="112" font-size="19" font-weight="700" text-anchor="start" fill="#172f43">Hip travel along X</text>
+<line x1="100" y1="253.0" x2="965" y2="253.0" stroke="#9dabb3" stroke-width="1.5"/>
+<text x="86" y="258.0" font-size="15" font-weight="500" text-anchor="end" fill="#495e70">0</text>
+<line x1="100" y1="194.5" x2="965" y2="194.5" stroke="#d4dee4" stroke-width="1.5"/>
+<text x="86" y="199.5" font-size="15" font-weight="500" text-anchor="end" fill="#495e70">0.8</text>
+<line x1="100" y1="136.0" x2="965" y2="136.0" stroke="#d4dee4" stroke-width="1.5"/>
+<text x="86" y="141.0" font-size="15" font-weight="500" text-anchor="end" fill="#495e70">1.6</text>
+<text x="100.0" y="278" font-size="15" font-weight="500" text-anchor="middle" fill="#495e70">Frame 0</text>
+<text x="532.5" y="278" font-size="15" font-weight="500" text-anchor="middle" fill="#495e70">Frame 35</text>
+<text x="965.0" y="278" font-size="15" font-weight="500" text-anchor="middle" fill="#495e70">Frame 70</text>
+<path d="M100.00,253.00 L112.36,252.13 L124.71,250.91 L137.07,249.51 L149.43,248.00 L161.79,246.42 L174.14,244.64 L186.50,242.81 L198.86,240.95 L211.21,239.06 L223.57,237.11 L235.93,235.30 L248.29,233.52 L260.64,231.77 L273.00,230.05 L285.36,228.37 L297.71,226.75 L310.07,225.15 L322.43,223.57 L334.79,221.98 L347.14,220.38 L359.50,218.74 L371.86,217.07 L384.21,215.36 L396.57,213.62 L408.93,211.89 L421.29,210.12 L433.64,208.30 L446.00,206.44 L458.36,204.57 L470.71,202.72 L483.07,201.00 L495.43,199.36 L507.79,197.80 L520.14,196.29 L532.50,194.80 L544.86,193.30 L557.21,191.79 L569.57,190.27 L581.93,188.74 L594.29,187.17 L606.64,185.39 L619.00,183.53 L631.36,181.62 L643.71,179.67 L656.07,177.67 L668.43,175.71 L680.79,173.88 L693.14,172.18 L705.50,170.58 L717.86,169.08 L730.21,167.63 L742.57,166.19 L754.93,164.75 L767.29,163.29 L779.64,161.81 L792.00,160.25 L804.36,158.62 L816.71,156.95 L829.07,155.22 L841.43,153.47 L853.79,151.63 L866.14,149.77 L878.50,147.93 L890.86,146.15 L903.21,144.45 L915.57,142.92 L927.93,141.46 L940.29,140.03 L952.64,138.60 L965.00,137.13" stroke="#137474" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<text x="40" y="318" font-size="19" font-weight="700" text-anchor="start" fill="#172f43">Left foot X minus right foot X</text>
+<line x1="100" y1="459.0" x2="965" y2="459.0" stroke="#d4dee4" stroke-width="1.5"/>
+<text x="86" y="464.0" font-size="15" font-weight="500" text-anchor="end" fill="#495e70">-0.4</text>
+<line x1="100" y1="400.5" x2="965" y2="400.5" stroke="#9dabb3" stroke-width="1.5"/>
+<text x="86" y="405.5" font-size="15" font-weight="500" text-anchor="end" fill="#495e70">0</text>
+<line x1="100" y1="342.0" x2="965" y2="342.0" stroke="#d4dee4" stroke-width="1.5"/>
+<text x="86" y="347.0" font-size="15" font-weight="500" text-anchor="end" fill="#495e70">0.4</text>
+<text x="100.0" y="484" font-size="15" font-weight="500" text-anchor="middle" fill="#495e70">Frame 0</text>
+<text x="532.5" y="484" font-size="15" font-weight="500" text-anchor="middle" fill="#495e70">Frame 35</text>
+<text x="965.0" y="484" font-size="15" font-weight="500" text-anchor="middle" fill="#495e70">Frame 70</text>
+<path d="M100.00,396.59 L112.36,403.25 L124.71,412.33 L137.07,422.58 L149.43,432.71 L161.79,441.71 L174.14,448.35 L186.50,452.58 L198.86,454.79 L211.21,455.47 L223.57,455.31 L235.93,453.19 L248.29,449.61 L260.64,444.81 L273.00,439.16 L285.36,432.94 L297.71,425.38 L310.07,417.22 L322.43,408.40 L334.79,398.84 L347.14,388.53 L359.50,378.44 L371.86,368.98 L384.21,360.95 L396.57,354.78 L408.93,350.62 L421.29,348.64 L433.64,347.94 L446.00,348.77 L458.36,351.42 L470.71,355.90 L483.07,362.06 L495.43,368.81 L507.79,376.10 L520.14,383.97 L532.50,392.54 L544.86,402.00 L557.21,412.14 L569.57,422.78 L581.93,433.35 L594.29,443.08 L606.64,449.48 L619.00,453.67 L631.36,455.94 L643.71,456.61 L656.07,456.11 L668.43,453.30 L680.79,448.95 L693.14,443.59 L705.50,437.58 L717.86,430.99 L730.21,423.33 L742.57,415.10 L754.93,406.18 L767.29,396.57 L779.64,386.36 L792.00,376.58 L804.36,368.19 L816.71,361.53 L829.07,356.41 L841.43,352.54 L853.79,351.42 L866.14,351.54 L878.50,353.16 L890.86,356.41 L903.21,361.23 L915.57,367.25 L927.93,373.80 L940.29,380.82 L952.64,388.38 L965.00,396.50" stroke="#b24629" stroke-width="3" stroke-linejoin="round" fill="none"/>
+</g>
+</svg>
