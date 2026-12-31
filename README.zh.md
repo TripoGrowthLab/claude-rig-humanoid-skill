@@ -27,7 +27,7 @@ blender -b --factory-startup --python-exit-code 1 --python scripts/check.py -- -
 
 镜头跟随角色移动，GLB 保留向前位移。脚本要求一张绑定网格和 Mixamo 风格的关节命名。
 
-[实测结果](docs/results.md) · [操作步骤与排错](docs/workflow.md) · [智能体操作指引](SKILL.md)
+[实测结果与排错](docs/results.zh.md) · [操作步骤与排错](docs/workflow.md) · [智能体操作指引](SKILL.md)
 
 ## 换成自己的模型
 

@@ -1,5 +1,15 @@
 # What changed when we removed one vertex’s weights?
 
+**English** · [简体中文](results.zh.md)
+
+**The character walks. Is the skinning complete?** Play the clip, then count vertices with no bone influence. The damaged sample still alternates its feet with all 65 bones present. The weight check is the part that detects the missing vertex.
+
+1. If the skeleton moves but the mesh slides as one piece, inspect deformation after subtracting hip travel.
+2. If the mesh deforms but a small area stays behind, look for unweighted vertices and weight sums outside tolerance.
+3. If both pass, review elbows, knees and boots in a fixed camera. The [preview](motion.mp4) tracks the hips.
+
+## One-vertex control
+
 [Original](../examples/static.glb) · [Rigged walk](../examples/motion.glb) · [Blender playback](motion.mp4) · [Cloud settings](run.json)
 
 Tripo Studio MCP created a rig and a walk. The local check used Blender 5.2.2 at 30 fps. In the negative control we copied the same GLB into a fresh process and removed every weight from vertex 0 in memory. No file was edited. A separate run on the static asset failed at the missing armature check.
